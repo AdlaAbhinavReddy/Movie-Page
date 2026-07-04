@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+.moviebackground {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/orange-color-bg.png");
+    min-height: 100vh;
+    background-size: cover;
+}
+
+.nemoimages {
+    padding: 15px;
+    margin: 15px;
+    border-radius: 6px;
+}
+
+.Moviename {
+    margin: 15px;
+    font-family: Roboto;
+    color: white;
+    font-weight: bold;
+}
+
+.watchnowbutton {
+    margin: 15px;
+    font-family: Roboto;
+    color: #ff8348;
+    background-color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+}
+
+.synopsis {
+    margin: 15px;
+    padding: 15px;
+    font-family: Roboto;
+    font-size: 15px;
+    color: white;
+}
+
+.suggestions {
+    margin: 15px;
+}
+
+.similarheading {
+    margin: 15px;
+    font-family: Roboto;
+    color: white;
+}
+
+.suggestmovies {
+    margin: 10px;
+    width: 100px;
+    border-radius: 8px;
+}
